@@ -181,13 +181,27 @@ Boolean algebra → gates → combinational → sequential → Verilog modules
 
 <img src="https://raw.githubusercontent.com/dracsInfi19/dracsInfi19/main/assets/divider.svg" width="100%"/>
 
+<a id="focus"></a>
+
+## 🧭 Current Focus
+
+| Track | Work | Status |
+|:---|:---|:---|
+| RTL design | [**riscv-core**](https://github.com/dracsInfi19/riscv-core): 5-stage pipelined RV32I core in Verilog with a custom instruction | In progress |
+| FPGA accelerator | [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): stereo disparity engine in Verilog with a Python golden model | Specification and verification plan complete; software reference next |
+| Learning | [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum): structured VLSI roadmap with completion criteria and a dated progress log | Ongoing |
+| Research | Approximate 4:2 compressors and paper review ([Review-Papers](https://github.com/dracsInfi19/Review-Papers)) | Ongoing |
+
 <a id="repos"></a>
 
 ## 📦 Repositories
 
 | Repo | What's in it |
 |:---|:---|
+| [**riscv-core**](https://github.com/dracsInfi19/riscv-core) | 5-stage pipelined RV32I core in Verilog with a custom instruction; measured speedup and area cost versus a single-cycle baseline |
+| [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator) | FPGA stereo depth (disparity) accelerator: architecture, verification plan, evaluation plan and phased build guide |
 | [**Gods-Hand**](https://github.com/dracsInfi19/Gods-Hand) | LoRa mesh SOS system for flood scenarios: gateway engine, simulator, 23 unit tests, web dashboard |
+| [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum) | Structured VLSI learning roadmap with topics, references, completion criteria and a dated progress log |
 | [**Review-Papers**](https://github.com/dracsInfi19/Review-Papers) | Reviewed research papers with notes |
 | [**RESEARCH-PAPERS**](https://github.com/dracsInfi19/RESEARCH-PAPERS) | Deep learning and research of quantum domains |
 | [**Classical-Projects**](https://github.com/dracsInfi19/Classical-Projects) | Classical engineering projects |
@@ -212,7 +226,7 @@ Gateway engine for flood scenarios: link-quality routing, SOS validation, priori
 </td>
 <td width="33%" valign="top" align="center">
 
-### 🔲 RISC-V Core
+### [🔲 RISC-V Core](https://github.com/dracsInfi19/riscv-core)
 **Pipelined RTL · in progress**
 
 `Verilog` `RISC-V` `Pipeline` `Testbench`
