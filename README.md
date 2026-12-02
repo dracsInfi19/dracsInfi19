@@ -11,20 +11,22 @@
 
 <a href="#portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&labelColor=020617"/></a>
 <a href="#snapshot"><img src="https://img.shields.io/badge/SNAPSHOT-7C3AED?style=for-the-badge&labelColor=020617"/></a>
-<a href="#research"><img src="https://img.shields.io/badge/RESEARCH-FF8C00?style=for-the-badge&labelColor=020617"/></a>
-<a href="#repos"><img src="https://img.shields.io/badge/REPOS-00D9FF?style=for-the-badge&labelColor=020617"/></a>
-<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-7C3AED?style=for-the-badge&labelColor=020617"/></a>
-<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-FF8C00?style=for-the-badge&labelColor=020617"/></a>
+<a href="#focus"><img src="https://img.shields.io/badge/FOCUS-FF8C00?style=for-the-badge&labelColor=020617"/></a>
+<a href="#roadmap"><img src="https://img.shields.io/badge/ROADMAP-00D9FF?style=for-the-badge&labelColor=020617"/></a>
+<a href="#research"><img src="https://img.shields.io/badge/RESEARCH-7C3AED?style=for-the-badge&labelColor=020617"/></a>
+<a href="#repos"><img src="https://img.shields.io/badge/REPOS-FF8C00?style=for-the-badge&labelColor=020617"/></a>
+<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-00D9FF?style=for-the-badge&labelColor=020617"/></a>
+<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-7C3AED?style=for-the-badge&labelColor=020617"/></a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=760&lines=Designing+approximate+4%3A2+compressors+for+efficient+multipliers;Writing+Verilog+RTL+%E2%86%92+simulate+%E2%86%92+measure+%E2%86%92+optimize;Building+a+pipelined+RISC-V+core+with+a+custom+instruction;Building+ESP32+%26+LoRa+systems+that+sense+the+real+world;Reading+papers+until+I+find+the+research+gap"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=760&lines=Building+a+pipelined+RISC-V+core+with+a+custom+instruction;Writing+Verilog+RTL+%E2%86%92+simulate+%E2%86%92+measure+%E2%86%92+optimize;Verifying+RTL+with+self-checking+testbenches;Designing+approximate+4%3A2+compressors+for+efficient+multipliers;Building+ESP32+%26+LoRa+systems+that+sense+the+real+world;Targeting+VLSI+design+verification+and+RTL+roles"/>
 
 <br>
 
 <img src="https://img.shields.io/badge/◉_STATUS-ONLINE-00D9FF?style=flat-square&labelColor=020617"/>
 <img src="https://img.shields.io/badge/◉_FOCUS-VLSI-7C3AED?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/◉_MODE-RESEARCH-FF8C00?style=flat-square&labelColor=020617"/>
+<img src="https://img.shields.io/badge/◉_TARGET-DV_·_RTL_·_PD-FF8C00?style=flat-square&labelColor=020617"/>
 <img src="https://komarev.com/ghpvc/?username=dracsInfi19&style=flat-square&color=00D9FF&label=PROFILE+VIEWS&labelColor=020617"/>
 
 </div>
@@ -44,6 +46,7 @@
 <a href="https://vichaar-adarsh.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_PORTFOLIO-00D9FF?style=for-the-badge&labelColor=020617"/></a>
 <a href="https://vichaar-adarsh.vercel.app/repos.html"><img src="https://img.shields.io/badge/GITHUB_REPOS-7C3AED?style=for-the-badge&labelColor=020617"/></a>
 <a href="https://vichaar-adarsh.vercel.app/contact.html"><img src="https://img.shields.io/badge/CONTACT-FF8C00?style=for-the-badge&labelColor=020617"/></a>
+<a href="https://github.com/dracsInfi19/portfolio"><img src="https://img.shields.io/badge/SOURCE-dracsInfi19%2Fportfolio-181717?style=for-the-badge&logo=github&labelColor=020617"/></a>
 
 </div>
 
@@ -54,7 +57,7 @@
 
 | Page | What you get |
 |:---|:---|
-| [**About me**](https://vichaar-adarsh.vercel.app/) | Bio, education, a draggable **3D silicon chip** (three.js) and an interactive **full-adder lab** |
+| [**About me**](https://vichaar-adarsh.vercel.app/) | Bio, education, current projects, a draggable **3D silicon chip** (three.js) and an interactive **full-adder lab** |
 | [**GitHub repos**](https://vichaar-adarsh.vercel.app/repos.html) | Pulled live from the GitHub API, with filters |
 | [**Contact**](https://vichaar-adarsh.vercel.app/contact.html) | Opens your mail app with the message pre-filled |
 
@@ -81,15 +84,20 @@ Cambridge Institute of Technology, Bengaluru
 **🎯 Primary focus**<br>
 VLSI · RTL design · Computer arithmetic · Approximate computing
 
+**📌 Career target**<br>
+VLSI campus placement · Primary track: Design Verification<br>
+Secondary: Physical Design and STA · Also: RTL design, FPGA
+
 </td>
 <td width="50%" valign="top">
 
 **🛠️ I work with**<br>
 Verilog · Python · C / C++ · Java · Git<br>
+Icarus Verilog · GTKWave · Yosys (WSL / Ubuntu)<br>
 Arduino · ESP32 · LoRa · Sensors · Wireless communication
 
 **🤝 Open to**<br>
-Research collaboration · VLSI / hardware projects · Internships
+VLSI internships · Research collaboration · VLSI / hardware projects
 
 </td>
 </tr>
@@ -104,6 +112,130 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,git,github,vscode,linux,arduino,raspberrypi&theme=dark"/>
 
 </div>
+
+<img src="https://raw.githubusercontent.com/dracsInfi19/dracsInfi19/main/assets/divider.svg" width="100%"/>
+
+<a id="focus"></a>
+
+## 🧭 Current Focus
+
+| Track | Work | Status |
+|:---|:---|:---|
+| RTL design | [**riscv-core**](https://github.com/dracsInfi19/riscv-core): 5-stage pipelined RV32I core in Verilog with a custom instruction | In progress: ALU (ADD, SUB, AND done; remaining operations and testbench next) |
+| FPGA accelerator | [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): stereo disparity engine in Verilog with a Python golden model | Specification and verification plan complete; software reference next |
+| Learning | [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum): 12-phase VLSI roadmap with completion criteria and a dated progress log | Ongoing: Phase 1 (digital electronics), Phases 4 and 5 via riscv-core |
+| Tooling | [**bitforge**](https://github.com/dracsInfi19/bitforge): arithmetic-circuit architecture comparison tool, gated by [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Deployed (gateway on Vercel with Supabase; app on Streamlit) |
+| Research | Approximate 4:2 compressors and paper review ([Review-Papers](https://github.com/dracsInfi19/Review-Papers)) | Ongoing |
+
+<a id="roadmap"></a>
+
+## 🗺️ VLSI Project Roadmap
+
+Twelve projects, built in the order below. Each one ships with a repository, documentation, self-checking verification and measured results. Full scope and acceptance criteria are in [`project-roadmap.md`](https://github.com/dracsInfi19/silicon-design-curriculum/blob/main/docs/project-roadmap.md).
+
+| # | Project | Scope | Status |
+|:-:|:---|:---|:---|
+| 1 | [**RISC-V core**](https://github.com/dracsInfi19/riscv-core) | 5-stage pipeline, custom instruction, measured speedup versus area cost | In progress |
+| 2 | Formal verification campaign | Prove properties of a core or accelerator; inject bugs to show the testbenches catch them | Planned |
+| 3 | Tiny Tapeout chip | Design submitted for fabrication | Planned |
+| 4 | NPU | Systolic array for digit recognition, Sky130 layout, compared against a CPU | Planned |
+| 5 | PPA auto-tuner | Searches OpenLane settings for the best area, power and speed trade-off | Planned |
+| 6 | Timing-closure agent | Reads OpenSTA reports, applies fixes, reruns; benchmarked on 5 to 10 designs | Planned |
+| 7 | Static timing analyzer | Own STA engine benchmarked against OpenSTA | Planned |
+| 8 | Crypto accelerator | AES or SHA-256 with power-analysis protection | Planned |
+| 9 | Attention accelerator | INT8 transformer attention, tiled dataflow, compared against CPU and GPU | Planned |
+| 10 | ML-KEM accelerator | Post-quantum key encapsulation: NTT hardware, constant-time, side-channel hardening | Planned |
+| 11 | Out-of-order core | Superscalar RISC-V: branch prediction, register renaming, reorder buffer, riscv-formal | Planned |
+| 12 | Mixed-signal block | PLL or SAR ADC in Sky130, characterized with open tools | Planned |
+
+<a id="repos"></a>
+
+## 📦 Repositories
+
+| Repo | What's in it |
+|:---|:---|
+| [**riscv-core**](https://github.com/dracsInfi19/riscv-core) | 5-stage pipelined RV32I core in Verilog with a custom instruction; measured speedup and area cost versus a single-cycle baseline |
+| [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator) | FPGA stereo depth (disparity) accelerator: architecture, verification plan, evaluation plan and phased build guide |
+| [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum) | 12-phase VLSI learning roadmap with topics, references, completion criteria, project roadmap and a dated progress log |
+| [**bitforge**](https://github.com/dracsInfi19/bitforge) | arithsim: compares adders, subtractors, multipliers and compressors on delay, area, power, PDP, EDP and ADP; golden-model verification, Liberty import, web UI |
+| [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Sign-in gateway for BitForge: visitor and staff authentication, Supabase storage, short-lived handoff tokens (Vercel serverless) |
+| [**Gods-Hand**](https://github.com/dracsInfi19/Gods-Hand) | LoRa mesh SOS system for flood scenarios: gateway engine, simulator, 23 unit tests, web dashboard |
+| [**Review-Papers**](https://github.com/dracsInfi19/Review-Papers) | Reviewed research papers with notes |
+| [**RESEARCH-PAPERS**](https://github.com/dracsInfi19/RESEARCH-PAPERS) | Deep learning and research of quantum domains |
+| [**Classical-Projects**](https://github.com/dracsInfi19/Classical-Projects) | Classical engineering projects |
+| [**Python_practice**](https://github.com/dracsInfi19/Python_practice) | Python practice problems in one place |
+| [**SipkeCenter-X-Adarsh**](https://github.com/dracsInfi19/SipkeCenter-X-Adarsh) | An educational website (HTML) |
+
+<a id="projects"></a>
+
+## 🚀 Project Lab
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### [🔲 RISC-V Core](https://github.com/dracsInfi19/riscv-core)
+**Pipelined RTL · in progress**
+
+`Verilog` `RISC-V` `Pipeline` `Testbench`
+
+5-stage RV32I core in Verilog with one custom instruction. Goal: measured speedup against area cost.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### [🧮 BitForge · arithsim](https://github.com/dracsInfi19/bitforge)
+**Arithmetic architecture explorer**
+
+`Python` `Streamlit` `Liberty` `Pareto` `TOPSIS`
+
+Ranks adder, multiplier and compressor architectures on delay, area, power and PDP. Every design is checked against a golden model. Accepts user netlists and Liberty cell data. Sign-in via [bitforge-gateway](https://github.com/dracsInfi19/bitforge-gateway).
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### [📡 Gods Hand](https://github.com/dracsInfi19/Gods-Hand)
+**LoRa mesh SOS system**
+
+`Python` `LoRa` `ESP32` `Dijkstra` `DBSCAN` `Kalman`
+
+Gateway engine for flood scenarios: link-quality routing, SOS validation, priority scoring, GPS refinement and a web dashboard. 23 unit tests. Node firmware and drone verification in progress.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### [🎞️ Stereo Depth Accelerator](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator)
+**FPGA disparity engine**
+
+`Verilog` `FPGA` `Python`
+
+Stereo disparity engine with a Python golden model. Specification and verification plan complete; software reference next.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### [📚 Silicon Design Curriculum](https://github.com/dracsInfi19/silicon-design-curriculum)
+**12-phase VLSI roadmap**
+
+`Digital` `CMOS` `RTL` `DV` `STA` `PD`
+
+Topics, references and completion criteria from digital electronics to specialisation, with a dated progress log and the 12-project roadmap.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🌌 Quantum Communication
+**BB84-inspired experiment**
+
+`Polarization` `QBER`
+
+Explores polarized weak-laser communication, key generation and eavesdropper simulation.
+
+</td>
+</tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/dracsInfi19/dracsInfi19/main/assets/divider.svg" width="100%"/>
 
@@ -150,6 +282,8 @@ An approximate design simplifies these equations. Some of the 32 input combinati
 truth table → error distance → error pattern → multiplier effect → application effect → research gap
 ```
 
+[**bitforge**](https://github.com/dracsInfi19/bitforge) automates the comparison step for adders, multipliers and compressors, including approximate multipliers with NMED and MRED.
+
 </details>
 
 <details>
@@ -177,75 +311,9 @@ Boolean algebra → gates → combinational → sequential → Verilog modules
    → testbenches → simulation → RTL → synthesis → area / power / delay → VLSI
 ```
 
+The full 12-phase plan, from digital electronics to specialisation, is in [silicon-design-curriculum](https://github.com/dracsInfi19/silicon-design-curriculum).
+
 </details>
-
-<img src="https://raw.githubusercontent.com/dracsInfi19/dracsInfi19/main/assets/divider.svg" width="100%"/>
-
-<a id="focus"></a>
-
-## 🧭 Current Focus
-
-| Track | Work | Status |
-|:---|:---|:---|
-| RTL design | [**riscv-core**](https://github.com/dracsInfi19/riscv-core): 5-stage pipelined RV32I core in Verilog with a custom instruction | In progress |
-| FPGA accelerator | [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): stereo disparity engine in Verilog with a Python golden model | Specification and verification plan complete; software reference next |
-| Learning | [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum): structured VLSI roadmap with completion criteria and a dated progress log | Ongoing |
-| Research | Approximate 4:2 compressors and paper review ([Review-Papers](https://github.com/dracsInfi19/Review-Papers)) | Ongoing |
-
-<a id="repos"></a>
-
-## 📦 Repositories
-
-| Repo | What's in it |
-|:---|:---|
-| [**riscv-core**](https://github.com/dracsInfi19/riscv-core) | 5-stage pipelined RV32I core in Verilog with a custom instruction; measured speedup and area cost versus a single-cycle baseline |
-| [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator) | FPGA stereo depth (disparity) accelerator: architecture, verification plan, evaluation plan and phased build guide |
-| [**Gods-Hand**](https://github.com/dracsInfi19/Gods-Hand) | LoRa mesh SOS system for flood scenarios: gateway engine, simulator, 23 unit tests, web dashboard |
-| [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum) | Structured VLSI learning roadmap with topics, references, completion criteria and a dated progress log |
-| [**Review-Papers**](https://github.com/dracsInfi19/Review-Papers) | Reviewed research papers with notes |
-| [**RESEARCH-PAPERS**](https://github.com/dracsInfi19/RESEARCH-PAPERS) | Deep learning and research of quantum domains |
-| [**Classical-Projects**](https://github.com/dracsInfi19/Classical-Projects) | Classical engineering projects |
-| [**Python_practice**](https://github.com/dracsInfi19/Python_practice) | Python practice problems in one place |
-| [**SipkeCenter-X-Adarsh**](https://github.com/dracsInfi19/SipkeCenter-X-Adarsh) | An educational website (HTML) |
-
-<a id="projects"></a>
-
-## 🚀 Project Lab
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-### [📡 Gods Hand](https://github.com/dracsInfi19/Gods-Hand)
-**LoRa mesh SOS system**
-
-`Python` `LoRa` `ESP32` `Dijkstra` `DBSCAN` `Kalman`
-
-Gateway engine for flood scenarios: link-quality routing, SOS validation, priority scoring, GPS refinement and a web dashboard. 23 unit tests. Node firmware and drone verification in progress.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### [🔲 RISC-V Core](https://github.com/dracsInfi19/riscv-core)
-**Pipelined RTL · in progress**
-
-`Verilog` `RISC-V` `Pipeline` `Testbench`
-
-Pipelined RISC-V core in Verilog with one custom instruction. Goal: measured speedup against area cost.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🌌 Quantum Communication
-**BB84-inspired experiment**
-
-`Polarization` `QBER`
-
-Explores polarized weak-laser communication, key generation and eavesdropper simulation.
-
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>🧠 Skill matrix</b> &nbsp;🟢 comfortable · 🟡 growing</summary>
@@ -256,14 +324,17 @@ Explores polarized weak-laser communication, key generation and eavesdropper sim
 |:---|:---|:---:|
 | Digital | Logic gates · Boolean algebra · Computer arithmetic | 🟢 |
 | HDL | Verilog | 🟢 |
-| HDL | RTL | 🟡 |
+| HDL | RTL · Self-checking testbenches | 🟡 |
+| Architecture | RV32I · Pipelining · Hazards | 🟡 |
 | VLSI | Approximate computing · Compressor design | 🟢 |
 | VLSI | CMOS fundamentals · Multiplier architecture | 🟡 |
+| Tools | Icarus Verilog · GTKWave · Yosys · WSL / Linux · Git | 🟡 |
 | Programming | Python | 🟢 |
 | Programming | C / C++ · Java · DSA | 🟡 |
 | Algorithms | Dijkstra routing · DBSCAN clustering · Kalman filtering | 🟡 |
 | Embedded | Arduino · ESP32 | 🟢 |
 | Embedded | LoRa mesh networking | 🟡 |
+| Web | Vercel serverless · Supabase · Streamlit | 🟡 |
 | Research | Paper reading · Literature review | 🟢 |
 | Research | Gap identification | 🟡 |
 | Quantum | Communication | 🟡 |
