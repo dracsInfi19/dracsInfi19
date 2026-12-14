@@ -12,11 +12,12 @@
 <a href="#portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&labelColor=020617"/></a>
 <a href="#snapshot"><img src="https://img.shields.io/badge/SNAPSHOT-7C3AED?style=for-the-badge&labelColor=020617"/></a>
 <a href="#focus"><img src="https://img.shields.io/badge/FOCUS-FF8C00?style=for-the-badge&labelColor=020617"/></a>
-<a href="#roadmap"><img src="https://img.shields.io/badge/ROADMAP-00D9FF?style=for-the-badge&labelColor=020617"/></a>
-<a href="#research"><img src="https://img.shields.io/badge/RESEARCH-7C3AED?style=for-the-badge&labelColor=020617"/></a>
-<a href="#repos"><img src="https://img.shields.io/badge/REPOS-FF8C00?style=for-the-badge&labelColor=020617"/></a>
-<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-00D9FF?style=for-the-badge&labelColor=020617"/></a>
-<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-7C3AED?style=for-the-badge&labelColor=020617"/></a>
+<a href="#highlights"><img src="https://img.shields.io/badge/HIGHLIGHTS-00D9FF?style=for-the-badge&labelColor=020617"/></a>
+<a href="#roadmap"><img src="https://img.shields.io/badge/ROADMAP-7C3AED?style=for-the-badge&labelColor=020617"/></a>
+<a href="#research"><img src="https://img.shields.io/badge/RESEARCH-FF8C00?style=for-the-badge&labelColor=020617"/></a>
+<a href="#repos"><img src="https://img.shields.io/badge/REPOS-00D9FF?style=for-the-badge&labelColor=020617"/></a>
+<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-7C3AED?style=for-the-badge&labelColor=020617"/></a>
+<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-FF8C00?style=for-the-badge&labelColor=020617"/></a>
 
 <br><br>
 
@@ -126,6 +127,38 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 | Learning | [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum): 12-phase VLSI roadmap with completion criteria and a dated progress log | Ongoing: Phase 1 (digital electronics), Phases 4 and 5 via riscv-core |
 | Tooling | [**bitforge**](https://github.com/dracsInfi19/bitforge): arithmetic-circuit architecture comparison tool, gated by [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Deployed (gateway on Vercel with Supabase; app on Streamlit) |
 | Research | Approximate 4:2 compressors and paper review ([Review-Papers](https://github.com/dracsInfi19/Review-Papers)) | Ongoing |
+
+<a id="highlights"></a>
+
+## ⭐ Project Highlights
+
+### [BitForge · arithsim](https://github.com/dracsInfi19/bitforge): arithmetic architecture comparison
+`Status: deployed`
+
+- Compares adder, subtractor, multiplier and compressor architectures on delay, area, power, PDP, EDP, ADP and PADP.
+- Verifies every design against a golden model; reports NMED and MRED for approximate multipliers.
+- Imports real cell data from Liberty (`.lib`) files and accepts user-written Verilog netlists.
+
+### [Gods Hand](https://github.com/dracsInfi19/Gods-Hand): LoRa mesh SOS system
+`Status: gateway software complete; node firmware and drone integration in progress`
+
+- Multi-hop routing using Dijkstra's algorithm with link-quality edge cost.
+- 0–100 SOS priority score from six weighted components, with retry, rate-limit and GPS sanity filtering.
+- Kalman-filtered position estimation, DBSCAN incident clustering, network simulator, web dashboard and 23 unit tests.
+
+### [Stereo Depth Accelerator](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): FPGA disparity engine
+`Status: specification complete; software reference next`
+
+- Target architecture: SAD block matching at one pixel pair per clock cycle, 320×240 resolution, 32 disparity levels.
+- Workload analysed at about 120 million absolute-difference operations per frame.
+- Verification plan based on bit-accurate comparison with a Python golden model.
+
+### [Phobos](https://github.com/dracsInfi19/phobos): embedded wiring and code diagnostics
+`Status: browser application, no backend`
+
+- Extracts pin usage from Arduino, ESP32 and STM32 sketches and compares it with the reported wiring.
+- Applies board-specific electrical and boot-pin rules.
+- Presents results as a diagnostic report and an interactive 3D board model.
 
 <a id="roadmap"></a>
 
@@ -324,7 +357,7 @@ The full 12-phase plan, from digital electronics to specialisation, is in [silic
 | Domain | Skill | Level |
 |:---|:---|:---:|
 | Digital | Logic gates · Boolean algebra · Computer arithmetic | 🟢 |
-| HDL | Verilog | 🟢 |
+| HDL | Verilog | 🟡 |
 | HDL | RTL · Self-checking testbenches | 🟡 |
 | Architecture | RV32I · Pipelining · Hazards | 🟡 |
 | VLSI | Approximate computing · Compressor design | 🟢 |
