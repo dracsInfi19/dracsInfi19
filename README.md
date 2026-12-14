@@ -132,6 +132,20 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 
 ## ⭐ Project Highlights
 
+### [RISC-V Core](https://github.com/dracsInfi19/riscv-core): pipelined RV32I processor
+`Status: in progress (ALU: ADD, SUB, AND done)`
+
+- Target: 5-stage pipeline with data forwarding, load-use stall and branch flush, plus one custom instruction.
+- Self-checking testbenches planned for every block and for full programs.
+- Planned measurement: cycle count and area against a single-cycle baseline.
+
+### [Stereo Depth Accelerator](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): FPGA disparity engine
+`Status: specification complete; software reference next`
+
+- Target architecture: SAD block matching at one pixel pair per clock cycle, 320×240 resolution, 32 disparity levels.
+- Workload analysed at about 120 million absolute-difference operations per frame.
+- Verification plan based on bit-accurate comparison with a Python golden model.
+
 ### [BitForge · arithsim](https://github.com/dracsInfi19/bitforge): arithmetic architecture comparison
 `Status: deployed`
 
@@ -146,19 +160,38 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 - 0–100 SOS priority score from six weighted components, with retry, rate-limit and GPS sanity filtering.
 - Kalman-filtered position estimation, DBSCAN incident clustering, network simulator, web dashboard and 23 unit tests.
 
-### [Stereo Depth Accelerator](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): FPGA disparity engine
-`Status: specification complete; software reference next`
-
-- Target architecture: SAD block matching at one pixel pair per clock cycle, 320×240 resolution, 32 disparity levels.
-- Workload analysed at about 120 million absolute-difference operations per frame.
-- Verification plan based on bit-accurate comparison with a Python golden model.
-
 ### [Phobos](https://github.com/dracsInfi19/phobos): embedded wiring and code diagnostics
-`Status: browser application, no backend`
+`Status: two versions (browser application and local debugger)`
 
 - Extracts pin usage from Arduino, ESP32 and STM32 sketches and compares it with the reported wiring.
-- Applies board-specific electrical and boot-pin rules.
-- Presents results as a diagnostic report and an interactive 3D board model.
+- Applies board-specific electrical and boot-pin rules, with an interactive 3D board model.
+- [Phobos Mark 2](https://github.com/dracsInfi19/phobos-mark2) adds a Python (FastAPI) local application with serial log diagnosis and voltage and power checks.
+
+### [BLACKBOX v3](https://github.com/dracsInfi19/blackbox-v3): end-to-end encrypted workspace
+`Status: browser application`
+
+- AES-GCM encryption with client-side key handling through the Web Crypto API.
+- Synchronized code editor and Markdown editor over public MQTT relays.
+- WebRTC voice, video and screen sharing.
+
+### [Silicon Design Curriculum](https://github.com/dracsInfi19/silicon-design-curriculum): VLSI learning roadmap
+`Status: ongoing`
+
+- 12 phases from digital electronics to specialisation.
+- Topics, references and completion criteria for each phase.
+- Dated progress log and a 12-project build plan.
+
+### Quantum Communication: BB84-inspired experiment
+`Status: experimental`
+
+- Polarized weak-laser communication and key generation.
+- QBER measurement and eavesdropper simulation.
+
+### [SipkeCenter](https://github.com/dracsInfi19/SipkeCenter-X-Adarsh): educational website
+`Status: static website`
+
+- Subject pages for engineering courses, built with HTML and CSS.
+- Downloadable syllabus, module notes and assignments.
 
 <a id="roadmap"></a>
 
@@ -194,9 +227,9 @@ Twelve projects, built in the order below. Each one ships with a repository, doc
 | [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Sign-in gateway for BitForge: visitor and staff authentication, Supabase storage, short-lived handoff tokens (Vercel serverless) |
 | [**Gods-Hand**](https://github.com/dracsInfi19/Gods-Hand) | LoRa mesh SOS system for flood scenarios: gateway engine, simulator, 23 unit tests, web dashboard |
 | [**phobos**](https://github.com/dracsInfi19/phobos) | Browser-based pin, wiring and code diagnostics for ESP32, Arduino Uno and STM32 Blue Pill projects, with a 3D board view |
+| [**phobos-mark2**](https://github.com/dracsInfi19/phobos-mark2) | Local IoT project debugger for Arduino, ESP32, ESP8266 and Pico (FastAPI and JavaScript) |
+| [**blackbox-v3**](https://github.com/dracsInfi19/blackbox-v3) | End-to-end encrypted collaborative workspace with code, documents, voice, video and screen sharing |
 | [**Review-Papers**](https://github.com/dracsInfi19/Review-Papers) | Reviewed research papers with notes |
-| [**RESEARCH-PAPERS**](https://github.com/dracsInfi19/RESEARCH-PAPERS) | Deep learning and research of quantum domains |
-| [**Classical-Projects**](https://github.com/dracsInfi19/Classical-Projects) | Classical engineering projects |
 | [**Python_practice**](https://github.com/dracsInfi19/Python_practice) | Python practice problems in one place |
 | [**SipkeCenter-X-Adarsh**](https://github.com/dracsInfi19/SipkeCenter-X-Adarsh) | An educational website (HTML) |
 
@@ -218,6 +251,16 @@ Twelve projects, built in the order below. Each one ships with a repository, doc
 </td>
 <td width="33%" valign="top" align="center">
 
+### [🎞️ Stereo Depth Accelerator](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator)
+**FPGA disparity engine**
+
+`Verilog` `FPGA` `Python`
+
+Stereo disparity engine with a Python golden model. Specification and verification plan complete; software reference next.
+
+</td>
+<td width="33%" valign="top" align="center">
+
 ### [🧮 BitForge · arithsim](https://github.com/dracsInfi19/bitforge)
 **Arithmetic architecture explorer**
 
@@ -226,6 +269,8 @@ Twelve projects, built in the order below. Each one ships with a repository, doc
 Ranks adder, multiplier and compressor architectures on delay, area, power and PDP. Every design is checked against a golden model. Accepts user netlists and Liberty cell data. Sign-in via [bitforge-gateway](https://github.com/dracsInfi19/bitforge-gateway).
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 ### [📡 Gods Hand](https://github.com/dracsInfi19/Gods-Hand)
@@ -236,18 +281,28 @@ Ranks adder, multiplier and compressor architectures on delay, area, power and P
 Gateway engine for flood scenarios: link-quality routing, SOS validation, priority scoring, GPS refinement and a web dashboard. 23 unit tests. Node firmware and drone verification in progress.
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
-### [🎞️ Stereo Depth Accelerator](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator)
-**FPGA disparity engine**
+### [🔌 Phobos](https://github.com/dracsInfi19/phobos)
+**Embedded diagnostics**
 
-`Verilog` `FPGA` `Python`
+`JavaScript` `three.js` `FastAPI` `ESP32` `STM32`
 
-Stereo disparity engine with a Python golden model. Specification and verification plan complete; software reference next.
+Pin, wiring and sketch diagnostics with a 3D board view. [Mark 2](https://github.com/dracsInfi19/phobos-mark2) adds a local debugger with serial log diagnosis.
 
 </td>
+<td width="33%" valign="top" align="center">
+
+### [🔐 BLACKBOX v3](https://github.com/dracsInfi19/blackbox-v3)
+**Encrypted workspace**
+
+`Web Crypto` `AES-GCM` `WebRTC` `MQTT`
+
+Browser-based end-to-end encrypted rooms with shared code and Markdown editors, voice, video and screen sharing.
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 ### [📚 Silicon Design Curriculum](https://github.com/dracsInfi19/silicon-design-curriculum)
@@ -266,6 +321,16 @@ Topics, references and completion criteria from digital electronics to specialis
 `Polarization` `QBER`
 
 Explores polarized weak-laser communication, key generation and eavesdropper simulation.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### [🎓 SipkeCenter](https://github.com/dracsInfi19/SipkeCenter-X-Adarsh)
+**Educational website**
+
+`HTML` `CSS`
+
+Static website with engineering subject pages and downloadable study material.
 
 </td>
 </tr>
