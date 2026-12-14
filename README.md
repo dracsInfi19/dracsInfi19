@@ -160,6 +160,7 @@ Twelve projects, built in the order below. Each one ships with a repository, doc
 | [**bitforge**](https://github.com/dracsInfi19/bitforge) | arithsim: compares adders, subtractors, multipliers and compressors on delay, area, power, PDP, EDP and ADP; golden-model verification, Liberty import, web UI |
 | [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Sign-in gateway for BitForge: visitor and staff authentication, Supabase storage, short-lived handoff tokens (Vercel serverless) |
 | [**Gods-Hand**](https://github.com/dracsInfi19/Gods-Hand) | LoRa mesh SOS system for flood scenarios: gateway engine, simulator, 23 unit tests, web dashboard |
+| [**phobos**](https://github.com/dracsInfi19/phobos) | Browser-based pin, wiring and code diagnostics for ESP32, Arduino Uno and STM32 Blue Pill projects, with a 3D board view |
 | [**Review-Papers**](https://github.com/dracsInfi19/Review-Papers) | Reviewed research papers with notes |
 | [**RESEARCH-PAPERS**](https://github.com/dracsInfi19/RESEARCH-PAPERS) | Deep learning and research of quantum domains |
 | [**Classical-Projects**](https://github.com/dracsInfi19/Classical-Projects) | Classical engineering projects |
