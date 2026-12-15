@@ -124,7 +124,7 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 |:---|:---|:---|
 | RTL design | [**riscv-core**](https://github.com/dracsInfi19/riscv-core): 5-stage pipelined RV32I core in Verilog with a custom instruction | In progress: ALU (ADD, SUB, AND done; remaining operations and testbench next) |
 | FPGA accelerator | [**stereo-depth-fpga-accelerator**](https://github.com/dracsInfi19/stereo-depth-fpga-accelerator): stereo disparity engine in Verilog with a Python golden model | Specification and verification plan complete; software reference next |
-| Learning | [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum): 12-phase VLSI roadmap with completion criteria and a dated progress log | Ongoing: Phase 1 (digital electronics), Phases 4 and 5 via riscv-core |
+| Learning | [**silicon-design-curriculum**](https://github.com/dracsInfi19/silicon-design-curriculum): 12-phase VLSI roadmap with completion criteria and a dated progress log | Phase 1 (digital electronics) completed; Phase 2 (CMOS fundamentals) in progress; Phases 4 and 5 via riscv-core |
 | Tooling | [**bitforge**](https://github.com/dracsInfi19/bitforge): arithmetic-circuit architecture comparison tool, gated by [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Deployed (gateway on Vercel with Supabase; app on Streamlit) |
 | Research | Approximate 4:2 compressors and paper review ([Review-Papers](https://github.com/dracsInfi19/Review-Papers)) | Ongoing |
 
@@ -175,7 +175,7 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 - WebRTC voice, video and screen sharing.
 
 ### [Silicon Design Curriculum](https://github.com/dracsInfi19/silicon-design-curriculum): VLSI learning roadmap
-`Status: ongoing`
+`Status: ongoing (Phase 1 completed, Phase 2 in progress)`
 
 - 12 phases from digital electronics to specialisation.
 - Topics, references and completion criteria for each phase.
