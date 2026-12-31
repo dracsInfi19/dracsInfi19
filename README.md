@@ -7,7 +7,15 @@
 <a href="https://vichaar-adarsh.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_PORTFOLIO-vichaar--adarsh.vercel.app-00D9FF?style=for-the-badge&labelColor=020617"/></a>
 <a href="https://www.linkedin.com/in/adarsh-s-vajrawad-4ba66b386"><img src="https://img.shields.io/badge/LINKEDIN-Adarsh_S_Vajrawad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617"/></a>
 
-<br><br>
+<br>
+
+<sub><b>Live apps:</b></sub> &nbsp;
+<a href="https://floodlink-xfactor.vercel.app"><img src="https://img.shields.io/badge/FloodLink-Live-00D9FF?style=flat-square&logo=vercel&logoColor=white&labelColor=020617"/></a>
+<a href="https://phobos-five.vercel.app"><img src="https://img.shields.io/badge/Phobos_3D-Live-7C3AED?style=flat-square&logo=vercel&logoColor=white&labelColor=020617"/></a>
+<a href="https://blackbox-v3-rouge.vercel.app"><img src="https://img.shields.io/badge/BLACKBOX_v3-Live-00D9FF?style=flat-square&logo=vercel&logoColor=white&labelColor=020617"/></a>
+<a href="https://bitforge-gateway.vercel.app"><img src="https://img.shields.io/badge/BitForge-Live-FF8C00?style=flat-square&logo=vercel&logoColor=white&labelColor=020617"/></a>
+
+<br>
 
 <a href="#focus"><img src="https://img.shields.io/badge/FOCUS-FF8C00?style=for-the-badge&labelColor=020617"/></a>
 <a href="#highlights"><img src="https://img.shields.io/badge/HIGHLIGHTS-00D9FF?style=for-the-badge&labelColor=020617"/></a>
@@ -108,11 +116,12 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 - Verification plan based on bit-accurate comparison with a Python golden model.
 
 ### [BitForge · arithsim](https://github.com/dracsInfi19/bitforge): arithmetic architecture comparison
-`Status: deployed`
+`Status: deployed` · [Live gateway](https://bitforge-gateway.vercel.app)
 
 - Compares adder, subtractor, multiplier and compressor architectures on delay, area, power, PDP, EDP, ADP and PADP.
 - Verifies every design against a golden model; reports NMED and MRED for approximate multipliers.
 - Imports real cell data from Liberty (`.lib`) files and accepts user-written Verilog netlists.
+- Includes Gemini provider settings and tests for AI-assisted analysis workflows.
 
 ### [Gods Hand](https://github.com/dracsInfi19/Gods-Hand): SOS mesh for flood scenarios
 `Status: gateway software and node firmware published; LoRa radio validation pending`
@@ -120,21 +129,21 @@ CIRCUIT → LOGIC → ARCHITECTURE → RTL → HARDWARE → SYSTEM → RESEARCH
 - Multi-hop routing using Dijkstra's algorithm with link-quality edge cost.
 - 0–100 SOS priority score, with retry, rate-limit and GPS sanity filtering.
 - Packet format with CRC16, serial bridge and live server mode.
-- ESP32 node and gateway sketches with a PC test harness (unit tests, build matrix, end-to-end simulation).
-- [FloodLink dashboard](https://github.com/dracsInfi19/floodlink-xfactor): rescue-team assignment and team phone view, with the radio link emulated over ESP-NOW.
+- ESP32 node and gateway sketches (including a single-file paste-and-upload SOS node sketch) with a PC test harness (unit tests, build matrix, end-to-end simulation).
+- [FloodLink dashboard](https://github.com/dracsInfi19/floodlink-xfactor) ([live](https://floodlink-xfactor.vercel.app)): rescue-team assignment, team phone view, and gateway/node-1 firmware over ESP-NOW.
 
 ### [Phobos](https://github.com/dracsInfi19/phobos): embedded wiring and code diagnostics
-`Status: two versions (browser application and local debugger)`
+`Status: two versions (browser application and local debugger)` · [Live 3D app](https://phobos-five.vercel.app)
 
 - Extracts pin usage from Arduino, ESP32 and STM32 sketches and compares it with the reported wiring.
 - Applies board-specific electrical and boot-pin rules, with an interactive 3D board model.
 - [Phobos Mark 2](https://github.com/dracsInfi19/phobos-mark2) adds a Python (FastAPI) local application with serial log diagnosis and voltage and power checks.
 
 ### [BLACKBOX v3](https://github.com/dracsInfi19/blackbox-v3): end-to-end encrypted workspace
-`Status: browser application`
+`Status: browser application` · [Live](https://blackbox-v3-rouge.vercel.app)
 
 - AES-GCM encryption with client-side key handling through the Web Crypto API.
-- Synchronized code editor and Markdown editor over public MQTT relays.
+- Synchronized code editor, Markdown editor, and encrypted shared whiteboard (`Board` tab) over public MQTT relays.
 - WebRTC voice, video and screen sharing.
 
 <a id="roadmap"></a>
@@ -368,11 +377,12 @@ Reviewed papers: [Review-Papers](https://github.com/dracsInfi19/Review-Papers).
 | [**bitforge**](https://github.com/dracsInfi19/bitforge) | arithsim: arithmetic architecture comparison with golden-model verification and Liberty import |
 | [**bitforge-gateway**](https://github.com/dracsInfi19/bitforge-gateway) | Sign-in gateway for BitForge (Vercel serverless, Supabase) |
 | [**Gods-Hand**](https://github.com/dracsInfi19/Gods-Hand) | SOS mesh: gateway engine, simulator, tests, web dashboard, ESP32 firmware |
-| [**floodlink-xfactor**](https://github.com/dracsInfi19/floodlink-xfactor) | Gods Hand gateway dashboard with rescue-team assignment and team phone view |
-| [**phobos**](https://github.com/dracsInfi19/phobos) | Browser-based pin, wiring and code diagnostics with a 3D board view |
+| [**floodlink-xfactor**](https://github.com/dracsInfi19/floodlink-xfactor) | Gods Hand gateway dashboard, team phone view, and gateway/node-1 firmware ([live](https://floodlink-xfactor.vercel.app)) |
+| [**phobos**](https://github.com/dracsInfi19/phobos) | Browser-based pin, wiring and code diagnostics with a 3D board view ([live](https://phobos-five.vercel.app)) |
 | [**phobos-mark2**](https://github.com/dracsInfi19/phobos-mark2) | Local IoT project debugger (FastAPI and JavaScript) |
-| [**blackbox-v3**](https://github.com/dracsInfi19/blackbox-v3) | End-to-end encrypted collaborative workspace |
-| [**portfolio**](https://github.com/dracsInfi19/portfolio) | Source of the portfolio website |
+| [**blackbox-v3**](https://github.com/dracsInfi19/blackbox-v3) | End-to-end encrypted collaborative workspace with shared whiteboard ([live](https://blackbox-v3-rouge.vercel.app)) |
+| [**Blackbox**](https://github.com/dracsInfi19/Blackbox) | Earlier single-file encrypted workspace (superseded by `blackbox-v3`) |
+| [**portfolio**](https://github.com/dracsInfi19/portfolio) | Source of the portfolio website ([live](https://vichaar-adarsh.vercel.app/)) |
 | [**Review-Papers**](https://github.com/dracsInfi19/Review-Papers) | Reviewed research papers with notes |
 | [**Python_practice**](https://github.com/dracsInfi19/Python_practice) | Python practice problems |
 | [**SipkeCenter-X-Adarsh**](https://github.com/dracsInfi19/SipkeCenter-X-Adarsh) | Educational website (HTML) |
@@ -385,6 +395,8 @@ Reviewed papers: [Review-Papers](https://github.com/dracsInfi19/Review-Papers).
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=dracsInfi19&show_icons=true&hide_border=true&bg_color=020617&title_color=00D9FF&icon_color=7C3AED&text_color=C9D1D9"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dracsInfi19&layout=compact&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=C9D1D9"/>
+<br>
+<img height="165" src="https://streak-stats.demolab.com?user=dracsInfi19&hide_border=true&background=020617&ring=00D9FF&fire=FF8C00&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
 
 </div>
 
